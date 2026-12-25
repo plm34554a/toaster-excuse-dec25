@@ -10,8 +10,9 @@ produced, with the punchline saved for the back half of the line.
 import os
 
 EXCUSE = (
-    "I held it down past setting 3 because my crumb tray hasn't been "
-    "emptied since October; the charcoal is a signed petition from the crumbs."
+    "I held it past setting 3 because my crumb tray hasn't been emptied "
+    "since October; the charcoal is the crumbs' signed petition demanding "
+    "weekends off."
 )
 
 
